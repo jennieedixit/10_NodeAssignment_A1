@@ -1,0 +1,15 @@
+{
+  "name": "assign_que11",
+  "version": "1.0.0",
+  "description": "Simple program for checking number where even,odd or zero",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "assign_que11": "^1.0.0"
+  }
+}

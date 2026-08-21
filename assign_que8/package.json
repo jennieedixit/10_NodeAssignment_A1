@@ -1,0 +1,16 @@
+{
+  "name": "assign_que8",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server":"node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "hello":"echo Hello from NOde.js",
+    "startapp": "node app.js",
+    "info":"This is my node app"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
